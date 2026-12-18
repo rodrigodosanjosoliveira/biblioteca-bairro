@@ -5,6 +5,7 @@
   "git_provider": "github",
   "base_ref": "origin/main",
   "hook_log": ".pipeline-claude/hook-log.jsonl",
+  "handoff_contract": true,
 
   "deliveries_dir": "docs-ai/deliveries",
   "index_file": "docs-ai/deliveries/INDEX.md",
